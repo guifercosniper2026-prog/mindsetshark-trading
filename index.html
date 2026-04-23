@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MINDSETSHARK TRADING | Official</title>
+    <style>
+        :root {
+            --zafiro: #001D3D;
+            --zafiro-oscuro: #000814;
+            --oro: #D4AF37;
+            --oro-brillante: #FFC300;
+            --blanco: #ffffff;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: var(--zafiro-oscuro);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: var(--blanco);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        /* SECCIÓN DE PORTADA */
+        .container {
+            max-width: 900px;
+            width: 90%;
+            margin: 40px auto;
+            text-align: center;
+        }
+
+        .portada-img {
+            width: 100%;
+            max-width: 500px; /* Ajusta según el tamaño de tu imagen */
+            border: 3px solid var(--oro);
+            border-radius: 10px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.8);
+            margin-bottom: 30px;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            letter-spacing: 2px;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+        }
+
+        .gold-text {
+            color: var(--oro);
+        }
+
+        /* BOTONES DE COMPRA */
+        .market-links {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 40px;
+        }
+
+        .btn-link {
+            text-decoration: none;
+            padding: 15px 35px;
+            border-radius: 5px;
+            font-weight: bold;
+            text-transform: uppercase;
+            transition: 0.3s;
+            border: 2px solid var(--oro);
+            min-width: 200px;
+            text-align: center;
+        }
+
+        /* Estilo Hotmart */
+        .hotmart {
+            background-color: var(--oro);
+            color: var(--zafiro-oscuro);
+        }
+
+        .hotmart:hover {
+            background-color: transparent;
+            color: var(--oro);
+        }
+
+        /* Estilo Gumroad */
+        .gumroad {
+            background-color: transparent;
+            color: var(--oro);
+        }
+
+        .gumroad:hover {
+            background-color: var(--oro);
+            color: var(--zafiro-oscuro);
+        }
+
+        .footer {
+            margin-top: 60px;
+            padding: 20px;
+            font-size: 0.8rem;
+            opacity: 0.6;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <img src="MINDSETSHARK-TRADING- portada2.png" alt="Portada MindsetShark Trading" class="portada-img">
+
+        <h1>MINDSETSHARK <span class="gold-text">TRADING</span></h1>
+        <p>Selecciona tu plataforma preferida para adquirir el E-book:</p>
+
+        <div class="market-links">
+            <a href="https://hotmart.com/tu-link-aqui" target="_blank" class="btn-link hotmart">Comprar en HOTMART</a>
+            <a href="https://gumroad.com/tu-link-aqui" target="_blank" class="btn-link gumroad">Comprar en GUMROAD</a>
+        </div>
+    </div>
+
+    <div class="footer">
+        © 2026 MINDSETSHARK TRADING | Sistemas de Alta Precisión
+    </div>
+
+</body>
+</html>
